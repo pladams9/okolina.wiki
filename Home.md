@@ -8,35 +8,35 @@ The basic idea is that the world will be generated first - unchanging base data 
 
 ## DB Structure
 rooms
-  id,
-  x_pos,
-  y_pos,
-  ...
-  room information
-  ...
+*   id,
+*   x_pos,
+*   y_pos,
+*   ...
+*   room information
+*   ...
 
 items
-  id,
-  name,
-  ...
-  item information
-  ...
+*   id,
+*   name,
+*   ...
+*   item information
+*   ...
 
 users
-  id,
-  username,
-  pasword_hash,
-  salt,
-  created_at,
+*   id,
+*   username,
+*   pasword_hash,
+*   salt,
+*   created_at,
 
 user_details
-  user_id,
-  current_room_id,
-  ...
-  user stats
-  ...
+*   user_id,
+*   current_room_id,
+*   ...
+*   user stats
+*   ...
 
 inventory_details
-  user_id,
-  item_id,
-  quantity
+*   user_id,
+*   item_id,
+*   quantity
